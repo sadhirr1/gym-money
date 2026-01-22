@@ -1,0 +1,38 @@
+{
+  "name": "jogger-grocery-delivery",
+  "version": "1.0.0",
+  "description": "A TypeScript platform connecting early morning joggers with neighbors needing grocery deliveries",
+  "main": "dist/cli/app.js",
+  "scripts": {
+    "start": "ts-node src/cli/app.ts",
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "dev": "ts-node src/cli/app.ts"
+  },
+  "keywords": [
+    "typescript",
+    "firebase",
+    "delivery",
+    "jogger",
+    "grocery",
+    "cli",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "firebase": "^12.4.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.10.1",
+    "fast-check": "^4.3.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
